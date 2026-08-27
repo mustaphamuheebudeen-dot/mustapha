@@ -1,0 +1,21 @@
+  body{
+            background-color: #98E8DE;
+        }
+        h1{
+            color: #4E1F6E;
+            
+        }
+        h2{
+            color: #3E3E75;
+        }
+        h3{
+            color: #3E3E75;
+        }
+        hr{
+            background-color: white;
+            border-style: none;
+           border-top-style:dotted;
+           border-color: grey;
+           border-width: 5px;
+            width: 7%;
+        }    
